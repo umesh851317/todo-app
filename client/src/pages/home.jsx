@@ -83,7 +83,7 @@ const Home = () => {
                      flex flex-col items-center gap-3'>
                             {/* input task */}
                             <section className='w-[93%] h-[12%] rounded-2xl flex justify-center items-center'>
-                                   <h1 className='bg-gray-800 h-[75%] w-[15%] text-3xl rounded-2xl flex justify-center items-center'>Tasks</h1>
+                                   <h1 className='bg-gray-800 text-amber-50 h-[75%] w-[15%] text-3xl rounded-2xl flex justify-center items-center'>Tasks</h1>
                             </section >
                             <form onSubmit={AddTask}
                                    className="w-[93%] flex items-center gap-3">
@@ -108,13 +108,13 @@ const Home = () => {
                                                  <div className="flex gap-3 mb-4">
                                                         <button onClick={() => setCurrBtn("All")}
                                                                className={`px-2 py-1 border rounded 
-                                                 ${currBtn == "All" ? "bg-gray-800" : "bg-gray-500"} `}>All</button>
+                                                 ${currBtn == "All" ? "bg-gray-800 text-amber-50" : "bg-gray-400"} `}>All</button>
                                                         <button onClick={() => setCurrBtn("Active")}
                                                                className={`px-2 py-1 border rounded 
-                                                 ${currBtn == "Active" ? "bg-gray-800" : "bg-gray-500"} `}>Active</button>
+                                                 ${currBtn == "Active" ? "bg-gray-800 text-amber-50" : "bg-gray-400"} `}>Active</button>
                                                         <button onClick={() => setCurrBtn("Done")}
                                                                className={`px-2 py-1 border rounded
-                                                 ${currBtn == "Done" ? "bg-gray-800" : "bg-gray-500"}`}>Done</button>
+                                                 ${currBtn == "Done" ? "bg-gray-800 text-amber-50" : "bg-gray-400"}`}>Done</button>
                                                  </div>
 
                                                  {/* Todo Item */}
